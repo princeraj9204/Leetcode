@@ -546,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/princeraj9204/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/princeraj9204/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/princeraj9204/Leetcode/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/princeraj9204/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/princeraj9204/Leetcode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/princeraj9204/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/princeraj9204/Leetcode/tree/master/0509-fibonacci-number) |
@@ -605,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/princeraj9204/Leetcode/tree/master/0258-add-digits) |
 | [0289-game-of-life](https://github.com/princeraj9204/Leetcode/tree/master/0289-game-of-life) |
 | [0682-baseball-game](https://github.com/princeraj9204/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/princeraj9204/Leetcode/tree/master/0735-asteroid-collision) |
@@ -727,4 +729,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/princeraj9204/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/princeraj9204/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
