@@ -4,15 +4,14 @@ class Solution {
         generate(n,0,0,ll,"");
         return ll;
     }
-    public static void generate(int n, int close,int open,List<String> ll,String ans){
-        if(open == n && close == n){
+    public static void generate(int n,int open,int close,List<String> ll,String ans){
+        if(open == n && close  == n){
             ll.add(ans);
-            return;
         }
         if(open > n || close > open){
             return;
         }
-        generate(n,close,open+1,ll,ans+"(");
-        generate(n,close+1,open,ll,ans+")");
+        generate(n,open+1,close,ll,ans+"(");
+        generate(n,open,close+1,ll,ans+")");
     }
 }
