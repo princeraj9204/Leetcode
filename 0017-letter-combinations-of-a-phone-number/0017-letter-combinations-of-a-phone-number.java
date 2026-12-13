@@ -1,11 +1,11 @@
 class Solution {
-    static String[] key= {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
+    static String[] key = {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
     public List<String> letterCombinations(String digits) {
         List<String> ans = new ArrayList<>();
         comb(digits,ans,"");
         return ans;
     }
-    public static void comb(String digits,List<String> ans,String str){
+    public static void comb(String digits, List<String> ans,String str){
         if(digits.length() == 0){
             ans.add(str);
             return;
