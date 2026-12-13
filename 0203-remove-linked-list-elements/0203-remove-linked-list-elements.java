@@ -28,8 +28,8 @@ class Solution {
             }else {
                 prev.next = head;
             }
-            head = head.next;
             prev = prev.next;
+            head = head.next;
         }
         return temp.next;
     }
