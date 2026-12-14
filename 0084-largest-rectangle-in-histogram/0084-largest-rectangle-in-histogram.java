@@ -9,8 +9,7 @@ class Solution {
                 int r = i;
                 if(st.isEmpty()){
                     area = Math.max(area,h*r);
-                }
-                else {
+                }else{
                     int l = st.peek();
                     area = Math.max(area,h*(r-l-1));
                 }
