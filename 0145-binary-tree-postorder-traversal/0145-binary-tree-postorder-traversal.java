@@ -14,17 +14,18 @@
  * }
  */
 class Solution {
-    public static void postorder(TreeNode root , List<Integer> list){
+    public List<Integer> postorderTraversal(TreeNode root) {
+        List<Integer> list  = new ArrayList<>();
+        post(list,root);
+        return list;
+    }
+    public static void post(List<Integer> list  , TreeNode root){
         if(root == null){
             return;
         }
-        postorder(root.left , list);
-        postorder(root.right , list);
+        post(list,root.left);
+        post(list,root.right);
         list.add(root.val);
-    }
-    public List<Integer> postorderTraversal(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        postorder(root , list);
-        return list;
+        return;
     }
 }
